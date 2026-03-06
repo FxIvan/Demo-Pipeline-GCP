@@ -1,0 +1,26 @@
+{
+  "codProvincia": "07",
+  "nombre": "Provincia de las Cimas",
+  "numMunicipios": 312,
+  "numMesas": 1840,
+  "mesasConstituidas": 1840,
+  "mesasSuspendidas": 0,
+  "censoCTotal": 521400,
+  "votos": {
+    "validos": 368970,
+    "nulos": 2100,
+    "blancos": 8420
+  },
+  "participacion": {
+    "pctTotalVotantes": 7291,
+    "porcentaje": 72.91,
+    "votantes": 380100
+  },
+  "resultados": [
+    { "codigoCandidatura": "0001", "siglas": "PPT",  "votos": 152400, "porcentaje": 41.30, "escanos": 28 },
+    { "codigoCandidatura": "0002", "siglas": "SOC",  "votos": 121300, "porcentaje": 32.88, "escanos": 21 },
+    { "codigoCandidatura": "0004", "siglas": "LIB",  "votos": 58200,  "porcentaje": 15.77, "escanos": 10 },
+    { "codigoCandidatura": "0006", "siglas": "VRD",  "votos": 37070,  "porcentaje": 10.05, "escanos": 3 }
+  ],
+  "ultimaActualizacion": "2026-02-15T20:35:00Z"
+}

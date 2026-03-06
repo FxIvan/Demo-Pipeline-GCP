@@ -1,0 +1,76 @@
+{
+  "codProvincia": "07",
+  "nombreProvincia": "Provincia de las Cimas",
+  "participacionTotal": 0.7291,
+  "ganador": {
+    "codigoCandidatura": "0001",
+    "siglas": "PPT",
+    "nombre": "Partido Popular de las Tierras",
+    "color": "#FC0000",
+    "lider": {
+      "nombre": "Elena Madruga Soto",
+      "imagen": "https://storage.googleapis.com/elecciones-mock/imgs/candidatos/0001_07.jpg"
+    },
+    "escanos": 28,
+    "porcentaje": 41.30
+  },
+  "partidos": [
+    {
+      "codigoCandidatura": "0001",
+      "siglas": "PPT",
+      "color": "#FC0000",
+      "votos": 152400,
+      "porcentaje": 41.30,
+      "escanos": 28,
+      "lider": "Elena Madruga Soto"
+    },
+    {
+      "codigoCandidatura": "0002",
+      "siglas": "SOC",
+      "color": "#00437E",
+      "votos": 121300,
+      "porcentaje": 32.88,
+      "escanos": 21,
+      "lider": "Laura Peinado Duran"
+    },
+    {
+      "codigoCandidatura": "0004",
+      "siglas": "LIB",
+      "color": "#540088",
+      "votos": 58200,
+      "porcentaje": 15.77,
+      "escanos": 10,
+      "lider": "Ana Solís Barranco"
+    },
+    {
+      "codigoCandidatura": "0006",
+      "siglas": "VRD",
+      "color": "#61E06B",
+      "votos": 37070,
+      "porcentaje": 10.05,
+      "escanos": 3,
+      "lider": "Pedro Cifuentes Mora"
+    }
+  ],
+  "municipios": [
+    {
+      "codMunicipio": "042",
+      "nombre": "Villanueva del Río",
+      "participacion": 0.7214,
+      "ganador": { "siglas": "PPT", "color": "#FC0000", "porcentaje": 44.94 }
+    },
+    {
+      "codMunicipio": "098",
+      "nombre": "Puerto Helado",
+      "participacion": 0.6891,
+      "ganador": { "siglas": "SOC", "color": "#00437E", "porcentaje": 38.20 }
+    },
+    {
+      "codMunicipio": "113",
+      "nombre": "Torrecampo del Monte",
+      "participacion": 0.8100,
+      "ganador": { "siglas": "PPT", "color": "#FC0000", "porcentaje": 50.10 }
+    }
+  ],
+  "generadoEn": "2026-02-15T20:36:45Z"
+}

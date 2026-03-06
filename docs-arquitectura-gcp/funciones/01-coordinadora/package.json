@@ -1,0 +1,10 @@
+{
+  "name": "demo-pipeline-coordinadora",
+  "version": "1.0.0",
+  "description": "DEMO — Coordinadora: publica 4 lotes de provincias ficticias en el topic orquestador",
+  "main": "index.js",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@google-cloud/pubsub": "^4.3.3"
+  }
+}

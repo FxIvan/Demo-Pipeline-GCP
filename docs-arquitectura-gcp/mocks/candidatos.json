@@ -1,0 +1,41 @@
+[
+  {
+    "codigoCandidatura": "0001",
+    "siglas": "PPT",
+    "nombre": "Partido Popular de las Tierras",
+    "color": "#FC0000",
+    "candidatos": [
+      { "codProvincia": "07", "numeroOrden": "001", "nombre": "Elena Madruga Soto",    "cargo": "Presidenta" },
+      { "codProvincia": "07", "numeroOrden": "002", "nombre": "Ricardo Fortún Acebal", "cargo": "" },
+      { "codProvincia": "08", "numeroOrden": "001", "nombre": "Marcos Valero Ibáñez",  "cargo": "" }
+    ]
+  },
+  {
+    "codigoCandidatura": "0002",
+    "siglas": "SOC",
+    "nombre": "Socialistas de las Tierras Medias",
+    "color": "#00437E",
+    "candidatos": [
+      { "codProvincia": "07", "numeroOrden": "001", "nombre": "Laura Peinado Duran",   "cargo": "" },
+      { "codProvincia": "08", "numeroOrden": "001", "nombre": "Javier Ríos Melcón",    "cargo": "" }
+    ]
+  },
+  {
+    "codigoCandidatura": "0004",
+    "siglas": "LIB",
+    "nombre": "Libres y Progresistas",
+    "color": "#540088",
+    "candidatos": [
+      { "codProvincia": "07", "numeroOrden": "001", "nombre": "Ana Solís Barranco",    "cargo": "" }
+    ]
+  },
+  {
+    "codigoCandidatura": "0006",
+    "siglas": "VRD",
+    "nombre": "Coalición Verde Regional",
+    "color": "#61E06B",
+    "candidatos": [
+      { "codProvincia": "07", "numeroOrden": "001", "nombre": "Pedro Cifuentes Mora",  "cargo": "" }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "demo-pipeline-worker",
+  "version": "1.0.0",
+  "description": "DEMO — Worker: recibe un municipio por Pub/Sub y lo sube como JSON a GCS",
+  "main": "index.js",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@google-cloud/storage": "^7.7.0"
+  }
+}

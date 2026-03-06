@@ -1,0 +1,22 @@
+{
+  "_descripcion": "Mensaje publicado por el Orquestador al topic 'pipeline-sync-municipio'",
+  "codProvincia": "07",
+  "codMunicipio": "042",
+  "nombre": "Villanueva del Río",
+  "numMesas": 8,
+  "mesasConstituidas": 8,
+  "censoCTotal": 4210,
+  "votos": {
+    "validos": 2987,
+    "nulos": 14,
+    "blancos": 52
+  },
+  "participacion": {
+    "porcentaje": 72.14,
+    "votantes": 3053
+  },
+  "resultados": [
+    { "codigoCandidatura": "0001", "siglas": "PPT", "votos": 1342, "porcentaje": 44.94, "concejales": 5 },
+    { "codigoCandidatura": "0002", "siglas": "SOC", "votos": 954,  "porcentaje": 31.94, "concejales": 3 }
+  ]
+}

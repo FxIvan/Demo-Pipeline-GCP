@@ -1,0 +1,11 @@
+{
+  "name": "demo-pipeline-orquestador",
+  "version": "1.0.0",
+  "description": "DEMO — Orquestador: procesa un lote de provincias con datos mock y hace fan-out de municipios",
+  "main": "index.js",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@google-cloud/pubsub": "^4.3.3",
+    "@google-cloud/storage": "^7.7.0"
+  }
+}
